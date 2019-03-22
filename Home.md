@@ -6,7 +6,7 @@
 
 I needed Practice using GitHub's Tools, so I felt having a test page could be handy.
 
-**Can I use any code in this Repo**
+**Can I use any code in this Repo?:**
 
 I guess, but half of it will be extremely basic.
 
